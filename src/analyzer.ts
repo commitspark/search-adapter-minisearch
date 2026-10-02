@@ -4,7 +4,7 @@
  */
 export type WordAnalyzer = (word: string) => string[]
 
-export interface AnalyzedWord {
+interface AnalyzedWord {
   terms: string[]
   // offsets of the word in the analyzed text
   start: number

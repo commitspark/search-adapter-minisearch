@@ -1,6 +1,6 @@
 type CommitHash = string
 
-export interface IndexCache<Index> {
+interface IndexCache<Index> {
   getIndex: (
     commitHash: CommitHash,
     buildIndex: () => Promise<Index>,
