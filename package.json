@@ -3,6 +3,10 @@
   "description": "Keyword search adapter for Commitspark based on MiniSearch",
   "version": "1.0.0-beta.1",
   "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/commitspark/search-adapter-minisearch.git"
+  },
   "private": false,
   "files": [
     "dist/**",
